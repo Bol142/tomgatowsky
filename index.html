@@ -5,25 +5,25 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   
   <!-- SEO Primario -->
-  <title>Tom Gatowsky — Tom's Adventures | Fumetto Indie, Filosofia & Scienza</title>
-  <meta name="description" content="Scopri Tom's Adventures (Tom Gatowsky): il fumetto indie stampato in risograph e serigrafia. Le avventure filosofiche e scientifiche del gatto Tom, del gufo Albert e di Jenny." />
-  <meta name="keywords" content="Tom Gatowsky, Tom's Adventures, fumetto indie, fumetto underground, risograph, serigrafia, Marco Bolmida, Il Mago Frensis, Spazio Muffa, Torino, fumetto scientifico, filosofia" />
+  <title>Tom Gatowsky | Fumetto Indie, Filosofia & Scienza — Finalista Lucca Project Contest 2026</title>
+  <meta name="description" content="Scopri Tom Gatowsky: il fumetto indie stampato in risograph e serigrafia, finalista al Lucca Comics Project Contest 2026. Le avventure filosofiche e scientifiche del gatto Tom, del gufo Albert e di Jenny." />
+  <meta name="keywords" content="Tom Gatowsky, Lucca Comics Project Contest 2026, finalista Lucca Project Contest, fumetto indie, fumetto underground, risograph, serigrafia, Marco Bolmida, Il Mago Frensis, Spazio Muffa, Torino, fumetto scientifico, filosofia" />
   <meta name="author" content="Marco Bolmida & Il Mago Frensis" />
   <meta name="robots" content="index, follow" />
-  <link rel="canonical" href="https://www.tomgatowsky.it/" />
+  <link rel="canonical" href="https://bol142.github.io/tomgatowsky/" />
 
   <!-- Open Graph / Social Media -->
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="it_IT" />
-  <meta property="og:site_name" content="Tom Gatowsky — Tom's Adventures" />
-  <meta property="og:title" content="Tom's Adventures — Il fumetto di Tom Gatowsky" />
-  <meta property="og:description" content="Un paffuto gatto di campagna, un gufo colto e una gatta brillante tra fisica quantistica, entropia e croccantini al salmone. Edizione limitata serigrafata." />
-  <meta property="og:url" content="https://www.tomgatowsky.it/" />
-  <meta property="og:image" content="https://www.tomgatowsky.it/assets/og-toms-adventures.jpg" />
+  <meta property="og:site_name" content="Tom Gatowsky" />
+  <meta property="og:title" content="Tom Gatowsky — Finalista Lucca Comics Project Contest 2026" />
+  <meta property="og:description" content="Un paffuto gatto di campagna, un gufo colto e una gatta brillante tra fisica quantistica, entropia e croccantini al salmone. Finalista al Lucca Comics Project Contest 2026." />
+  <meta property="og:url" content="https://bol142.github.io/tomgatowsky/" />
+  <meta property="og:image" content="https://bol142.github.io/tomgatowsky/assets/og-tom-gatowsky.jpg" />
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Tom's Adventures — Tom Gatowsky" />
+  <meta name="twitter:title" content="Tom Gatowsky — Finalista Lucca Comics Project Contest 2026" />
   <meta name="twitter:description" content="Strisce autoconclusive tra natura, fisica e malinconia. Scritto da Marco Bolmida, illustrato da Il Mago Frensis." />
 
   <!-- Dati Strutturati Schema.org (JSON-LD) per SEO Avanzata -->
@@ -31,10 +31,10 @@
   {
     "@context": "https://schema.org",
     "@type": "ComicSeries",
-    "name": "Tom's Adventures",
-    "alternateName": "Tom Gatowsky",
+    "name": "Tom Gatowsky",
     "inLanguage": "it",
     "genre": ["Fumetto Indipendente", "Filosofia", "Divulgazione Scientifica", "Umorismo"],
+    "award": "Finalista — Lucca Comics Project Contest 2026",
     "description": "Strisce autoconclusive che esplorano le leggi naturali, la fisica e la filosofia attraverso gli occhi del gatto Tom, del gufo Albert e della gatta Jenny.",
     "author": {
       "@type": "Person",
@@ -115,18 +115,6 @@
       background-size: 18px 18px;
     }
 
-    .halftone-bg {
-      background-color: var(--paper-white);
-      background-image: radial-gradient(var(--riso-blue) 1.25px, transparent 1.25px);
-      background-size: 8px 8px;
-    }
-
-    .halftone-dense {
-      background-color: var(--riso-blue);
-      background-image: radial-gradient(var(--paper-cream) 1px, transparent 1px);
-      background-size: 6px 6px;
-    }
-
     h1, h2, h3, h4 {
       font-family: var(--font-display);
       font-weight: 700;
@@ -142,6 +130,9 @@
       padding: 0 1.5rem;
     }
 
+    /* ==========================================================================
+       HEADER & NAVIGAZIONE
+       ========================================================================== */
     header {
       position: sticky;
       top: 0;
@@ -231,6 +222,9 @@
       box-shadow: 3px 3px 0px var(--riso-blue);
     }
 
+    /* ==========================================================================
+       HERO SECTION + LAUREL / RICONOSCIMENTO LUCCA PROJECT CONTEST 2026
+       ========================================================================== */
     .hero {
       padding: 4.5rem 0 5rem;
       border-bottom: var(--border-thick);
@@ -243,6 +237,13 @@
       align-items: center;
     }
 
+    .hero-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: 1.35rem;
+    }
+
     .hero-tag {
       display: inline-flex;
       align-items: center;
@@ -250,16 +251,21 @@
       background: var(--paper-white);
       border: var(--border-thin);
       padding: 0.35rem 0.85rem;
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       font-weight: 600;
-      margin-bottom: 1.25rem;
       box-shadow: var(--shadow-hard-sm);
     }
 
+    .hero-tag.award-tag {
+      background: var(--riso-blue);
+      color: var(--paper-cream);
+      border-color: var(--riso-blue);
+    }
+
     .hero h1 {
-      font-size: clamp(3rem, 6vw, 4.75rem);
+      font-size: clamp(3.1rem, 6.2vw, 4.9rem);
       margin-bottom: 1rem;
-      line-height: 0.98;
+      line-height: 0.96;
     }
 
     .hero h1 span {
@@ -268,7 +274,7 @@
       font-size: clamp(1.75rem, 3vw, 2.4rem);
       text-transform: none;
       letter-spacing: 0.01em;
-      margin-top: 0.4rem;
+      margin-top: 0.45rem;
       font-weight: 400;
     }
 
@@ -322,6 +328,11 @@
       transform: translate(-2px, -2px);
     }
 
+    /* Copertina Serigrafica + Timbro Editoriale Lucca */
+    .cover-wrapper {
+      position: relative;
+    }
+
     .cover-mockup {
       background: var(--riso-blue);
       color: var(--paper-cream);
@@ -332,7 +343,7 @@
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      min-height: 440px;
+      min-height: 455px;
       overflow: hidden;
     }
 
@@ -355,13 +366,48 @@
     }
 
     .cover-art {
-      margin: 1.75rem auto;
-      width: 210px;
-      height: 210px;
+      margin: 1.5rem auto 1rem;
+      width: 205px;
+      height: 205px;
       display: flex;
       align-items: center;
       justify-content: center;
       z-index: 1;
+    }
+
+    /* Fascetta / Laurel ufficiale stile festival indie */
+    .lucca-laurel-box {
+      z-index: 1;
+      margin: 0 auto 1.25rem;
+      padding: 0.55rem 1rem;
+      border: 1.5px solid rgba(253, 249, 219, 0.75);
+      background: rgba(20, 41, 107, 0.55);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.65rem;
+      text-align: center;
+      max-width: 92%;
+    }
+
+    .lucca-laurel-text {
+      line-height: 1.2;
+    }
+
+    .lucca-laurel-text strong {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 0.78rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--paper-cream);
+    }
+
+    .lucca-laurel-text span {
+      display: block;
+      font-size: 0.7rem;
+      letter-spacing: 0.04em;
+      opacity: 0.9;
     }
 
     .cover-footer {
@@ -371,10 +417,10 @@
 
     .cover-footer .title-script {
       font-family: var(--font-comic);
-      font-size: 2.2rem;
+      font-size: 2.35rem;
       line-height: 1.05;
       display: block;
-      margin-bottom: 0.5rem;
+      margin-bottom: 0.45rem;
     }
 
     .cover-footer small {
@@ -384,6 +430,9 @@
       text-transform: uppercase;
     }
 
+    /* ==========================================================================
+       SEZIONI & HEADER DI SEZIONE
+       ========================================================================== */
     section {
       padding: 5rem 0;
       border-bottom: var(--border-thick);
@@ -418,6 +467,9 @@
       font-size: 0.92rem;
     }
 
+    /* ==========================================================================
+       PERSONAGGI
+       ========================================================================== */
     .characters-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -499,6 +551,9 @@
       margin-right: 4px;
     }
 
+    /* ==========================================================================
+       STRISCE & TEMI
+       ========================================================================== */
     .strips-section {
       background-color: var(--paper-white);
     }
@@ -596,6 +651,9 @@
       opacity: 0.8;
     }
 
+    /* ==========================================================================
+       LOCATIONS
+       ========================================================================== */
     .locations-wrapper {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -639,28 +697,61 @@
       font-size: 0.84rem;
     }
 
+    /* ==========================================================================
+       COLOPHON & RICONOSCIMENTO LUCCA COMICS PROJECT CONTEST 2026
+       ========================================================================== */
     .colophon-box {
       background: var(--riso-blue);
       color: var(--paper-cream);
       border: var(--border-thick);
-      padding: 2.5rem;
+      padding: 2.75rem;
       box-shadow: 8px 8px 0px var(--riso-blue-dark);
       display: grid;
-      grid-template-columns: 1.2fr 1fr;
+      grid-template-columns: 1.25fr 1fr;
       gap: 2.5rem;
       align-items: center;
     }
 
     .colophon-box h3 {
       font-size: 2rem;
-      margin-bottom: 0.75rem;
+      margin-bottom: 0.85rem;
+    }
+
+    .contest-highlight {
+      margin-top: 1.4rem;
+      padding: 1rem 1.2rem;
+      background: var(--paper-cream);
+      color: var(--riso-blue);
+      border: 2px solid var(--paper-white);
+      box-shadow: 4px 4px 0px var(--riso-blue-dark);
+      display: flex;
+      align-items: center;
+      gap: 0.9rem;
+    }
+
+    .contest-highlight svg {
+      flex-shrink: 0;
+    }
+
+    .contest-highlight-body strong {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 0.95rem;
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+    }
+
+    .contest-highlight-body span {
+      display: block;
+      font-size: 0.82rem;
+      line-height: 1.4;
     }
 
     .credits-list {
       list-style: none;
       display: grid;
       grid-template-columns: repeat(2, 1fr);
-      gap: 1rem;
+      gap: 1.1rem;
       border-left: 2px solid rgba(253, 249, 219, 0.35);
       padding-left: 1.75rem;
     }
@@ -678,6 +769,9 @@
       letter-spacing: 0.02em;
     }
 
+    /* ==========================================================================
+       CONTATTI
+       ========================================================================== */
     .contact-grid {
       display: grid;
       grid-template-columns: 0.9fr 1.1fr;
@@ -795,6 +889,9 @@
       display: block;
     }
 
+    /* ==========================================================================
+       FOOTER
+       ========================================================================== */
     footer {
       background: var(--paper-white);
       padding: 2.5rem 0;
@@ -817,10 +914,7 @@
         grid-template-columns: 1fr;
       }
 
-      .characters-grid {
-        grid-template-columns: 1fr;
-      }
-
+      .characters-grid,
       .strips-grid {
         grid-template-columns: 1fr;
       }
@@ -853,7 +947,7 @@
     <div class="container nav-inner">
       <a href="#top" class="brand" aria-label="Tom Gatowsky Home">
         <span>TOM GATOWSKY</span>
-        <span class="brand-badge">ED. /100</span>
+        <span class="brand-badge">LUCCA PC ’26</span>
       </a>
       <nav aria-label="Navigazione principale">
         <ul>
@@ -871,13 +965,12 @@
     <section class="hero">
       <div class="container hero-grid">
         <div>
-          <div class="hero-tag">
-            <span>✦ FUMETTO INDIPENDENTE</span>
-            <span>•</span>
-            <span>RISOGRAPH & SERIGRAFIA</span>
+          <div class="hero-tags">
+            <span class="hero-tag award-tag">✦ FINALISTA LUCCA PROJECT CONTEST 2026</span>
+            <span class="hero-tag">RISOGRAPH & SERIGRAFIA</span>
           </div>
           <h1>
-            Tom’s Adventures
+            Tom Gatowsky
             <span>Filosofia da cortile, fisica quantistica e croccantini al salmone.</span>
           </h1>
           <p class="hero-lead">
@@ -889,30 +982,46 @@
           </div>
         </div>
 
-        <aside class="cover-mockup" aria-label="Copertina Tom's Adventures">
-          <div class="cover-edition">
-            <span>TORINO — AGOSTO 2026</span>
-            <span>TIRATURA LIMITATA /100</span>
-          </div>
+        <aside class="cover-wrapper" aria-label="Copertina Tom Gatowsky">
+          <div class="cover-mockup">
+            <div class="cover-edition">
+              <span>TORINO — AGOSTO 2026</span>
+              <span>TIRATURA LIMITATA /100</span>
+            </div>
 
-          <div class="cover-art">
-            <svg viewBox="0 0 220 220" width="210" height="210" role="img" aria-label="Illustrazione gomitolo di filo serigrafato">
-              <g fill="none" stroke="#fdf9db" stroke-width="5" stroke-linecap="round">
-                <circle cx="110" cy="82" r="52" />
-                <path d="M72 52 C105 38, 142 54, 156 86" />
-                <path d="M62 72 C102 58, 138 74, 152 106" />
-                <path d="M64 98 C98 86, 128 98, 138 124" />
-                <path d="M84 36 C74 70, 82 106, 106 132" />
-                <path d="M106 31 C96 68, 104 104, 128 128" />
-                <path d="M128 36 C120 66, 126 94, 146 114" />
-                <path d="M138 124 C178 134, 186 154, 124 162 C64 170, 56 188, 118 196 C154 201, 168 208, 152 215" />
-              </g>
-            </svg>
-          </div>
+            <div class="cover-art">
+              <svg viewBox="0 0 220 220" width="200" height="200" role="img" aria-label="Illustrazione gomitolo di filo serigrafato">
+                <g fill="none" stroke="#fdf9db" stroke-width="5" stroke-linecap="round">
+                  <circle cx="110" cy="82" r="52" />
+                  <path d="M72 52 C105 38, 142 54, 156 86" />
+                  <path d="M62 72 C102 58, 138 74, 152 106" />
+                  <path d="M64 98 C98 86, 128 98, 138 124" />
+                  <path d="M84 36 C74 70, 82 106, 106 132" />
+                  <path d="M106 31 C96 68, 104 104, 128 128" />
+                  <path d="M128 36 C120 66, 126 94, 146 114" />
+                  <path d="M138 124 C178 134, 186 154, 124 162 C64 170, 56 188, 118 196 C154 201, 168 208, 152 215" />
+                </g>
+              </svg>
+            </div>
 
-          <div class="cover-footer">
-            <span class="title-script">Tom’s Adventures</span>
-            <small>Marco Bolmida • Il Mago Frensis</small>
+            <!-- Fascetta selezione ufficiale Lucca Comics Project Contest 2026 -->
+            <div class="lucca-laurel-box">
+              <svg width="24" height="34" viewBox="0 0 24 34" fill="none" aria-hidden="true">
+                <path d="M18 30C10 26 6 18 7 6M7 11C11 10 13 8 14 5M6 17C10 16 13 14 14 11M7 23C11 22 14 20 15 17" stroke="#fdf9db" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+              <div class="lucca-laurel-text">
+                <strong>Progetto Finalista</strong>
+                <span>Lucca Comics Project Contest 2026</span>
+              </div>
+              <svg width="24" height="34" viewBox="0 0 24 34" fill="none" aria-hidden="true">
+                <path d="M6 30C14 26 18 18 17 6M17 11C13 10 11 8 10 5M18 17C14 16 11 14 10 11M17 23C13 22 10 20 9 17" stroke="#fdf9db" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+
+            <div class="cover-footer">
+              <span class="title-script">Tom Gatowsky</span>
+              <small>Marco Bolmida • Il Mago Frensis</small>
+            </div>
           </div>
         </aside>
       </div>
@@ -1181,8 +1290,19 @@
             <span class="section-kicker" style="color: var(--paper-cream); opacity: 0.85;">04 / L'Oggetto Editoriale</span>
             <h3>Edizione Limitata /100</h3>
             <p>
-              <em>Tom’s Adventures</em> nasce come autoproduzione curata nei minimi dettagli artigianali: copertina serigrafata a mano e interni stampati con inchiostro blu su carta avorio. Un oggetto da collezione prima ancora che un libro.
+              <em>Tom Gatowsky</em> nasce come autoproduzione curata nei minimi dettagli artigianali: copertina serigrafata a mano e interni stampati con inchiostro blu su carta avorio. Un oggetto da collezione prima ancora che un libro.
             </p>
+
+            <div class="contest-highlight" role="note" aria-label="Riconoscimento Lucca Comics Project Contest 2026">
+              <svg width="34" height="34" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+                <circle cx="18" cy="18" r="16" stroke="#1e3d9a" stroke-width="2.5"/>
+                <path d="M18 8L20.8 14.2L27.5 15L22.5 19.6L23.9 26.2L18 22.9L12.1 26.2L13.5 19.6L8.5 15L15.2 14.2L18 8Z" fill="#1e3d9a"/>
+              </svg>
+              <div class="contest-highlight-body">
+                <strong>Finalista — Lucca Comics Project Contest 2026</strong>
+                <span>Selezionato tra i progetti finalisti del prestigioso concorso dedicato alle nuove proposte del fumetto italiano.</span>
+              </div>
+            </div>
           </div>
 
           <ul class="credits-list">
@@ -1231,12 +1351,12 @@
           <div class="contact-info-card">
             <h3>Entra nel mondo di Tom Gatowsky</h3>
             <p>
-              Che tu sia un lettore curioso, una libreria indipendente, un festival del fumetto o un giornalista culturale, saremo felici di risponderti.
+              Che tu sia un lettore curioso, una libreria indipendente, un festival del fumetto o un editor interessato al progetto finalista al Lucca Comics Project Contest 2026, saremo felici di risponderti.
             </p>
             <ul class="contact-reasons">
               <li>Informazioni sulla disponibilità delle copie numerate (/100)</li>
               <li>Presentazioni, firmacopie e rassegne indie</li>
-              <li>Distribuzione presso librerie indipendenti e fumetterie</li>
+              <li>Proposte editoriali e distribuzione in libreria</li>
               <li>Rassegna stampa, interviste e tavole ad alta risoluzione</li>
             </ul>
           </div>
@@ -1257,7 +1377,8 @@
               <label for="motivo">Motivo della richiesta</label>
               <select id="motivo" name="motivo">
                 <option value="info-copie">Informazioni sul fumetto e copie disponibili</option>
-                <option value="libreria">Proposta libreria / distribuzione indipendente</option>
+                <option value="editoria">Proposta editoriale / Lucca Project Contest 2026</option>
+                <option value="libreria">Libreria / distribuzione indipendente</option>
                 <option value="eventi">Festival, mostre o presentazioni</option>
                 <option value="stampa">Stampa / Intervista agli autori</option>
                 <option value="altro">Altro messaggio per Tom, Albert e Jenny</option>
@@ -1266,7 +1387,7 @@
 
             <div class="form-group">
               <label for="messaggio">Il tuo messaggio *</label>
-              <textarea id="messaggio" name="messaggio" rows="4" placeholder="Raccontaci cosa vorresti sapere su Tom's Adventures..." required></textarea>
+              <textarea id="messaggio" name="messaggio" rows="4" placeholder="Raccontaci cosa vorresti sapere su Tom Gatowsky..." required></textarea>
             </div>
 
             <div class="checkbox-group">
@@ -1288,7 +1409,7 @@
   <footer>
     <div class="container footer-inner">
       <div>
-        <strong>TOM GATOWSKY — TOM’S ADVENTURES</strong> • Torino, 2026
+        <strong>TOM GATOWSKY</strong> • Finalista Lucca Comics Project Contest 2026 • Torino
       </div>
       <div>
         Testi di Marco Bolmida • Illustrazioni di Il Mago Frensis • Serigrafia Spazio Muffa
