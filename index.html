@@ -652,52 +652,6 @@
     }
 
     /* ==========================================================================
-       LOCATIONS
-       ========================================================================== */
-    .locations-wrapper {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 2.5rem;
-      align-items: stretch;
-    }
-
-    .locations-text {
-      background: var(--paper-white);
-      border: var(--border-thick);
-      padding: 2rem;
-      box-shadow: var(--shadow-hard);
-    }
-
-    .locations-text p + p {
-      margin-top: 1rem;
-    }
-
-    .locations-pills {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 1rem;
-    }
-
-    .loc-item {
-      background: var(--paper-white);
-      border: var(--border-thick);
-      padding: 1.25rem;
-      box-shadow: var(--shadow-hard-sm);
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-    }
-
-    .loc-item h4 {
-      font-size: 1.1rem;
-      margin-bottom: 0.4rem;
-    }
-
-    .loc-item p {
-      font-size: 0.84rem;
-    }
-
-    /* ==========================================================================
        COLOPHON & RICONOSCIMENTO LUCCA COMICS PROJECT CONTEST 2026
        ========================================================================== */
     .colophon-box {
@@ -908,7 +862,6 @@
 
     @media (max-width: 960px) {
       .hero-grid,
-      .locations-wrapper,
       .colophon-box,
       .contact-grid {
         grid-template-columns: 1fr;
@@ -934,8 +887,7 @@
       nav a:not(.nav-cta) {
         display: none;
       }
-      .form-row,
-      .locations-pills {
+      .form-row {
         grid-template-columns: 1fr;
       }
     }
@@ -953,7 +905,6 @@
         <ul>
           <li><a href="#personaggi">Personaggi</a></li>
           <li><a href="#strisce">Le Strisce</a></li>
-          <li><a href="#locations">Locations</a></li>
           <li><a href="#edizione">Edizione</a></li>
           <li><a href="#contatti" class="nav-cta">Chiedi Info</a></li>
         </ul>
@@ -990,18 +941,7 @@
             </div>
 
             <div class="cover-art">
-              <svg viewBox="0 0 220 220" width="200" height="200" role="img" aria-label="Illustrazione gomitolo di filo serigrafato">
-                <g fill="none" stroke="#fdf9db" stroke-width="5" stroke-linecap="round">
-                  <circle cx="110" cy="82" r="52" />
-                  <path d="M72 52 C105 38, 142 54, 156 86" />
-                  <path d="M62 72 C102 58, 138 74, 152 106" />
-                  <path d="M64 98 C98 86, 128 98, 138 124" />
-                  <path d="M84 36 C74 70, 82 106, 106 132" />
-                  <path d="M106 31 C96 68, 104 104, 128 128" />
-                  <path d="M128 36 C120 66, 126 94, 146 114" />
-                  <path d="M138 124 C178 134, 186 154, 124 162 C64 170, 56 188, 118 196 C154 201, 168 208, 152 215" />
-                </g>
-              </svg>
+              <img src="data:image/png;base64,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" alt="Illustrazione del gatto Tom" style="max-width: 100%; max-height: 200px; width: auto; height: auto; object-fit: contain; display: block;" />
             </div>
 
             <!-- Fascetta selezione ufficiale Lucca Comics Project Contest 2026 -->
@@ -1236,58 +1176,11 @@
       </div>
     </section>
 
-    <section id="locations">
-      <div class="container">
-        <div class="section-header">
-          <div>
-            <span class="section-kicker">03 / L'Ambientazione</span>
-            <h2>Le Locations</h2>
-          </div>
-          <p class="section-desc">
-            Un mondo fisico e filosofico dove i paesaggi sovrastano i protagonisti.
-          </p>
-        </div>
-
-        <div class="locations-wrapper">
-          <div class="locations-text">
-            <p>
-              Dalle campagne alle montagne, passando per strade, parchi cittadini e interni domestici: le ambientazioni di <strong>Tom Gatowsky</strong> sono il contenitore vivo in cui si dipanano le avventure quotidiane dei protagonisti.
-            </p>
-            <p>
-              L'osservazione di questi luoghi e l'interazione con le leggi naturali che li governano sono il vero motore dell'azione, costruita attorno alle similitudini tra i piccoli dubbi quotidiani e le regole scientifiche dell'universo.
-            </p>
-            <p>
-              Pensate come strisce autoconclusive dentro un ipotetico fermo immagine, le tavole lasciano talvolta scomparire i personaggi stessi, dando spazio solo alle loro parole e all'immensità del mondo che li circonda.
-            </p>
-          </div>
-
-          <div class="locations-pills">
-            <div class="loc-item">
-              <h4>Campi & Girasoli</h4>
-              <p>Dove la velocità della luce rivela che ciò che guardiamo appartiene già al passato.</p>
-            </div>
-            <div class="loc-item">
-              <h4>Osservatori & Vette</h4>
-              <p>Sotto cieli stellati in espansione dove esplodono supernove e nasce il bisogno di un abbraccio.</p>
-            </div>
-            <div class="loc-item">
-              <h4>Vicoli & Parchi</h4>
-              <p>Asfalto, lattine rovesciate e grandi alberi sotto cui interrogarsi sulla repulsione degli atomi.</p>
-            </div>
-            <div class="loc-item">
-              <h4>Interni & Cucine</h4>
-              <p>Pavimenti a scacchi e mensole da cui far cadere bottiglie per testare la gravità e il tempo.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <section id="edizione">
       <div class="container">
         <div class="colophon-box">
           <div>
-            <span class="section-kicker" style="color: var(--paper-cream); opacity: 0.85;">04 / L'Oggetto Editoriale</span>
+            <span class="section-kicker" style="color: var(--paper-cream); opacity: 0.85;">03 / L'Oggetto Editoriale</span>
             <h3>Edizione Limitata /100</h3>
             <p>
               <em>Tom Gatowsky</em> nasce come autoproduzione curata nei minimi dettagli artigianali: copertina serigrafata a mano e interni stampati con inchiostro blu su carta avorio. Un oggetto da collezione prima ancora che un libro.
@@ -1339,7 +1232,7 @@
       <div class="container">
         <div class="section-header">
           <div>
-            <span class="section-kicker">05 / Contatti</span>
+            <span class="section-kicker">04 / Contatti</span>
             <h2>Scrivici per Informazioni</h2>
           </div>
           <p class="section-desc">
