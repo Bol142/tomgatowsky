@@ -3,215 +3,53 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tom Gatowsky | Fumetto indie tra filosofia e fisica, finalista Lucca Comics 2026</title>
-<meta name="description" content="Tom's Adventures: strisce a fumetti tra filosofia, fisica e croccantini al salmone. Edizione limitata di 100 copie con copertina serigrafata a mano, finalista al Lucca Comics Project Contest 2026. Torino.">
+<title>Tom Gatowsky, fumetto indipendente tra filosofia e fisica</title>
+<meta name="description" content="Tom's Adventures: fumetto indipendente italiano tra filosofia, fisica e umorismo. Edizione limitata di 100 copie serigrafate a mano. Finalista Lucca Comics Project Contest 2026.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://www.tomgatowsky.it/">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; form-action 'self'; base-uri 'self'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="theme-color" content="#2A47A0">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Tom Gatowsky | Fumetto indie tra filosofia e fisica">
-<meta property="og:description" content="Un gatto, un gufo e una gatta osservano le leggi dell'universo. Edizione limitata di 100 copie. Finalista Lucca Comics Project Contest 2026.">
-<meta property="og:image" content="assets/copertina.jpg">
+<meta property="og:site_name" content="Tom Gatowsky">
+<meta property="og:title" content="Tom Gatowsky, fumetto indipendente tra filosofia e fisica">
+<meta property="og:description" content="Tom's Adventures: fumetto indipendente italiano tra filosofia, fisica e umorismo. Edizione limitata di 100 copie serigrafate a mano. Finalista Lucca Comics Project Contest 2026.">
+<meta property="og:url" content="https://www.tomgatowsky.it/">
+<meta property="og:image" content="https://www.tomgatowsky.it/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:locale" content="it_IT">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%232A47A0'/%3E%3Ctext x='32' y='47' font-size='44' font-weight='900' text-anchor='middle' fill='%23F8EEC0' font-family='Arial Black,Impact,sans-serif'%3ET%3C/text%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Rammetto+One&display=swap" rel="stylesheet">
-<style>
-:root{
-  --blue:#2A47A0;      /* blu serigrafia */
-  --deep:#17296B;      /* blu di sovrastampa */
-  --ivory:#F8EEC0;     /* avorio della copertina */
-  --white:#FFFFFF;     /* carta degli interni */
-  --pad:clamp(46px,6vw,96px);
-  --display:"Rammetto One","Arial Black",Impact,sans-serif;
-  --text:"Archivo","Arial Narrow",Arial,sans-serif;
-  --tomimg:url(assets/tom.jpg);
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:70px}
-body{margin:0;background:var(--blue);color:var(--blue);font-family:var(--text);font-stretch:85%;font-weight:600;font-size:clamp(1.02rem,.96rem + .3vw,1.2rem);line-height:1.5;position:relative;overflow-x:hidden}
-body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:80;opacity:.2;mix-blend-mode:multiply;
- background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .09 0 0 0 0 .16 0 0 0 0 .42 0 0 0 .7 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
-a{color:inherit}
-:focus-visible{outline:3px solid var(--ivory);outline-offset:3px;box-shadow:0 0 0 6px var(--blue)}
-img{display:block;max-width:100%;height:auto}
-h1,h2,h3{font-family:var(--display);font-weight:400;line-height:.95;margin:0}
-p{margin:0 0 1em}
-.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(18px,4vw,44px) 0 var(--pad)}
-section{position:relative;padding-block:clamp(4rem,9vw,8rem)}
-.on-blue{background:var(--blue);color:var(--ivory)}
-.on-white{background:var(--white);color:var(--blue)}
-.on-ivory{background:var(--ivory);color:var(--blue)}
-
-/* barra */
-.bar{position:fixed;top:0;left:0;right:0;z-index:70;background:var(--blue);color:var(--ivory);border-bottom:3px solid var(--ivory)}
-.bar .in{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding:.55rem clamp(14px,3vw,36px) .55rem var(--pad)}
-.brand{font-family:var(--display);text-decoration:none;font-size:1.05rem}
-.bar nav{display:flex;gap:1.3rem;font-weight:800}
-.bar nav a{text-decoration:none;border-bottom:3px solid transparent}
-.bar nav a:hover{border-color:var(--ivory)}
-@media(max-width:620px){.bar nav{width:100%;gap:1rem;font-size:.95rem;overflow-x:auto}}
-
-/* hero */
-.hero{min-height:100svh;padding:clamp(5.5rem,10vh,7rem) 0 clamp(7rem,12vh,9rem);overflow:hidden;display:flex;flex-direction:column;justify-content:center}
-.hero::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(var(--ivory) 1.2px,transparent 1.7px) 0 0/8px 8px;opacity:.1;-webkit-mask-image:linear-gradient(200deg,#000 0,transparent 60%);mask-image:linear-gradient(200deg,#000 0,transparent 60%)}
-.title{font-size:clamp(3.1rem,14.2vw,13.5rem);letter-spacing:-.015em;position:relative;z-index:2;color:var(--ivory);text-transform:none;user-select:none;-webkit-user-select:none;cursor:default}
-.title .row{display:block;white-space:nowrap}
-.title .ch{display:inline-block;will-change:transform}
-.hero .lead{position:relative;z-index:2;color:var(--ivory);font-size:clamp(1.2rem,1rem + 1vw,1.8rem);font-weight:800;line-height:1.2;max-width:24ch;margin:1.4rem 0 1.2rem}
-.hint{position:relative;z-index:2;color:var(--ivory);max-width:34ch;font-size:.98rem;opacity:.9;margin:0 0 1.5rem}
-.cta{position:relative;z-index:2;display:flex;gap:.9rem;flex-wrap:wrap}
-.btn{display:inline-block;font:inherit;font-weight:800;font-size:1.05rem;text-decoration:none;padding:.8rem 1.2rem;border:3px solid var(--ivory);background:var(--ivory);color:var(--blue);box-shadow:5px 5px 0 var(--deep);cursor:pointer;transition:transform .12s,box-shadow .12s}
-.btn:hover{transform:translate(2px,2px);box-shadow:3px 3px 0 var(--deep)}
-.btn:active{transform:translate(5px,5px);box-shadow:0 0 0 var(--deep)}
-.btn.ghost{background:transparent;color:var(--ivory)}
-.on-white .btn,.on-ivory .btn{background:var(--blue);color:var(--ivory);border-color:var(--blue);box-shadow:5px 5px 0 var(--ivory)}
-/* ritagli trascinabili */
-.sticker{position:absolute;z-index:5;touch-action:none;cursor:grab;border:9px solid var(--white);box-shadow:8px 9px 0 var(--deep);background:var(--white);transition:box-shadow .15s}
-.sticker img{pointer-events:none;-webkit-user-drag:none;user-select:none}
-.sticker.drag{cursor:grabbing;box-shadow:16px 18px 0 var(--deep)}
-.s-cover{right:6%;top:15%;width:clamp(120px,19vw,260px);transform:rotate(5deg);border-width:0;box-shadow:10px 10px 0 var(--deep)}
-.s-tom{right:28%;top:60%;width:clamp(84px,13vw,170px);transform:rotate(-7deg)}
-.s-albert{right:3%;top:62%;width:clamp(80px,12vw,160px);transform:rotate(6deg)}
-.s-jenny{right:21%;top:12%;width:clamp(70px,10vw,140px);transform:rotate(-4deg)}
-@media(max-width:720px){.s-cover{top:11%;right:2%}.s-tom{right:34%;top:74%}.s-albert{right:4%;top:76%}.s-jenny{right:36%;top:8%}}
-/* nastro */
-.tape{position:absolute;left:-3%;right:-3%;bottom:2.2rem;z-index:6;transform:rotate(-2.2deg);background:var(--white);color:var(--blue);border-block:3px solid var(--blue);overflow:hidden;white-space:nowrap}
-.tape .run{display:inline-flex;animation:run 38s linear infinite;padding:.5rem 0}
-.tape span{display:inline-flex;align-items:center;gap:1.1rem;padding-right:1.1rem;font-family:var(--display);font-size:1.05rem}
-.tape i{width:2rem;height:2rem;border-radius:50%;background:var(--tomimg) center/cover;border:2px solid var(--blue);flex:none}
-@keyframes run{to{transform:translateX(-50%)}}
-
-/* protagonisti */
-.who{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);align-items:center;border-top:4px solid var(--blue);padding:clamp(1.6rem,4vw,3rem) 0}
-.who:last-child{border-bottom:4px solid var(--blue)}
-.who .name{font-size:clamp(4.6rem,19vw,16rem);line-height:.88;position:relative;z-index:1;margin-right:-6vw;letter-spacing:-.02em}
-.who .info{position:relative;z-index:2}
-.who .pic{width:min(62%,230px);border:8px solid var(--white);box-shadow:8px 8px 0 var(--blue);margin:0 0 1.2rem -26%;transform:rotate(-4deg);background:var(--white)}
-.who:nth-child(even) .pic{transform:rotate(3.5deg)}
-.who .role{font-weight:800;margin-bottom:.4rem}
-.who p.d{max-width:38ch;font-size:1rem;line-height:1.45}
-.say{font:inherit;font-weight:800;cursor:pointer;background:var(--blue);color:var(--white);border:3px solid var(--blue);padding:.4rem .8rem;box-shadow:4px 4px 0 var(--ivory)}
-.say:hover{background:var(--white);color:var(--blue)}
-.bubble{position:relative;margin-top:1.3rem;max-width:30ch;background:var(--ivory);border:3px solid var(--blue);border-radius:20px;padding:.7rem 1rem;font-weight:800;line-height:1.25;animation:pop .22s ease-out}
-.bubble::before{content:"";position:absolute;top:-15px;left:30px;border:8px solid transparent;border-bottom:8px solid var(--blue);border-top:0}
-.bubble[hidden]{display:none}
-@keyframes pop{from{transform:scale(.92);opacity:0}to{transform:none;opacity:1}}
-@media(max-width:780px){.who{grid-template-columns:1fr}.who .name{margin-right:0}.who .pic{margin-left:0;width:150px}}
-
-/* tavole */
-h2.big{font-size:clamp(3rem,11vw,9.5rem);letter-spacing:-.015em;margin-bottom:.2em}
-.on-blue .lead,.on-white .lead,.on-ivory .lead{font-weight:800;font-size:clamp(1.15rem,1rem + .8vw,1.5rem);line-height:1.3;max-width:36ch}
-.filters{display:flex;flex-wrap:wrap;gap:.7rem;margin:1.6rem 0 3.2rem}
-.chip{font:inherit;font-weight:800;cursor:pointer;background:transparent;color:var(--ivory);border:3px solid var(--ivory);padding:.3rem .9rem;border-radius:999px}
-.chip[aria-pressed="true"]{background:var(--ivory);color:var(--blue)}
-.pile{display:grid;gap:clamp(3.4rem,8vw,7rem)}
-.tile{all:unset;box-sizing:border-box;cursor:pointer;display:block;position:relative;width:min(100%,860px);transition:transform .18s}
-.tile[hidden]{display:none}
-.tile:nth-child(odd){justify-self:start;transform:rotate(-1.3deg)}
-.tile:nth-child(even){justify-self:end;transform:rotate(1.1deg)}
-.tile:hover{transform:rotate(0) translateY(-6px)}
-.tile:focus-visible{outline:3px solid var(--ivory);outline-offset:8px}
-.tile .page{background:var(--white);box-shadow:14px 14px 0 var(--deep)}
-.tile .ttl{position:absolute;bottom:-1.1rem;background:var(--blue);color:var(--ivory);border:3px solid var(--ivory);padding:.25em .6em .3em;font-family:var(--display);font-size:clamp(1.3rem,3.6vw,2.7rem);line-height:1;transform:rotate(-2deg);max-width:92%}
-.tile:nth-child(odd) .ttl{left:-3%}
-.tile:nth-child(even) .ttl{right:-3%;transform:rotate(2deg)}
-.tile .who2{position:absolute;top:-.9rem;background:var(--white);color:var(--blue);border:3px solid var(--blue);padding:.1rem .7rem;font-weight:800;transform:rotate(3deg)}
-.tile:nth-child(odd) .who2{right:-2%}
-.tile:nth-child(even) .who2{left:-2%;transform:rotate(-3deg)}
-.count{font-weight:800;margin-top:3rem}
-
-/* lettore */
-dialog.reader{width:min(1060px,94vw);max-height:94vh;padding:0;border:4px solid var(--blue);background:var(--white);color:var(--blue);box-shadow:10px 10px 0 var(--ivory);overflow:auto}
-dialog.reader::backdrop{background:rgba(14,24,70,.9)}
-.reader .top{position:sticky;top:0;z-index:3;display:flex;gap:.8rem;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:.7rem 1rem;background:var(--white);border-bottom:3px solid var(--blue)}
-.reader .top h3{font-size:1.25rem}
-.reader .top .nav{display:flex;gap:.5rem}
-.sm{font:inherit;font-weight:800;font-size:.95rem;cursor:pointer;background:transparent;color:var(--blue);border:3px solid var(--blue);padding:.25rem .7rem}
-.sm:hover{background:var(--blue);color:var(--white)}
-.reader .page{border-bottom:3px solid var(--blue)}
-.reader .talk{padding:1.3rem clamp(1rem,3vw,2rem) 1.6rem;display:grid;gap:.9rem}
-.bub{max-width:min(78%,560px);border:3px solid var(--blue);border-radius:20px;padding:.6rem .95rem;font-weight:700;line-height:1.3;animation:pop .22s ease-out}
-.bub b{display:block;font-family:var(--display);font-weight:400;font-size:.9rem;margin-bottom:.15rem}
-.bub.r{justify-self:end;background:var(--blue);color:var(--white)}
-.reader .ctrl{position:sticky;bottom:0;z-index:3;background:var(--white);border-top:3px solid var(--blue);display:flex;gap:.8rem;align-items:center;flex-wrap:wrap;padding:.8rem clamp(1rem,3vw,2rem)}
-.reader .ctrl .btn{background:var(--blue);color:var(--white);border-color:var(--blue);box-shadow:4px 4px 0 var(--ivory);padding:.6rem 1rem}
-.reader .ctrl span{font-weight:800}
-.reader :focus-visible{outline-color:var(--blue);box-shadow:none}
-
-/* edizione */
-.ed{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(2rem,5vw,5rem);align-items:center}
-.num{font-family:var(--display);font-size:clamp(8rem,34vw,26rem);line-height:.8;color:transparent;-webkit-text-stroke:4px var(--blue);letter-spacing:-.03em;position:relative;margin:0}
-.num .book{position:absolute;right:2%;top:12%;width:34%;transform:rotate(6deg);box-shadow:10px 10px 0 var(--blue);border:0;-webkit-text-stroke:0}
-.on-ivory .pull{border:4px solid var(--blue);background:var(--white);padding:1rem 1.2rem;font-weight:800;box-shadow:7px 7px 0 var(--blue);margin:1.4rem 0}
-.colophon{margin:1.6rem 0 0;display:grid;grid-template-columns:auto 1fr;border-top:4px solid var(--blue)}
-.colophon dt,.colophon dd{margin:0;padding:.6rem 0;border-bottom:2px solid var(--blue)}
-.colophon dt{padding-right:1.6rem;opacity:.85}
-.colophon dd{font-weight:900}
-@media(max-width:820px){.ed{grid-template-columns:1fr}}
-
-/* la scatola */
-.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(2.4rem,5vw,4rem);align-items:start;margin-top:1.5rem}
-.formcard{position:relative;border:4px solid var(--blue);background:var(--white);padding:clamp(1.2rem,3vw,2rem);box-shadow:10px 10px 0 var(--blue)}
-.formcard .mascot{position:absolute;right:1.2rem;top:-3.2rem;width:96px;height:auto;border:6px solid var(--white);box-shadow:5px 5px 0 var(--blue);transform:rotate(6deg);background:var(--white)}
-.formcard .fh{font-size:clamp(1.4rem,3vw,2rem);margin-bottom:.35rem;padding-right:90px}
-.formcard .fs{font-weight:700;margin-bottom:1.2rem}
-form{display:grid;gap:1.3rem}
-form[hidden]{display:none}
-label{font-weight:800;display:grid;gap:.3rem}
-input[type=text],input[type=email],select,textarea{font:inherit;font-weight:700;color:var(--blue);background:var(--white);border:3px solid var(--blue);border-radius:0;padding:.55rem .6rem;width:100%}
-textarea{min-height:7.5rem;resize:vertical}
-select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--blue) 50%),linear-gradient(135deg,var(--blue) 50%,transparent 50%);background-position:calc(100% - 18px) 55%,calc(100% - 12px) 55%;background-size:6px 6px;background-repeat:no-repeat}
-input:focus,select:focus,textarea:focus{outline:none;background:var(--ivory)}
-.consent{display:flex;gap:.7rem;align-items:flex-start;font-weight:600;font-size:.95rem}
-.consent input{width:1.35rem;height:1.35rem;accent-color:var(--blue);margin-top:.15rem;flex:none}
-.reasons{padding:0;margin:1.4rem 0 0;list-style:none;display:grid;gap:.4rem;font-weight:700}
-.reasons li{padding-left:1.4rem;position:relative}
-.reasons li::before{content:"";position:absolute;left:0;top:.62em;width:.7rem;height:.7rem;background:var(--blue);transform:rotate(45deg)}
-.note{font-weight:800;border:3px dashed var(--blue);padding:.8rem 1rem;background:var(--white)}
-@media(max-width:860px){.contact{grid-template-columns:1fr}}
-
-footer{background:var(--blue);color:var(--ivory);padding:clamp(3rem,7vw,5rem) 0 clamp(5rem,9vw,7rem)}
-footer .logo{font-family:var(--display);font-size:clamp(2.6rem,12vw,10rem);line-height:.92;margin-bottom:1rem}
-footer p{margin:0 0 .3rem;font-weight:700}
-
-/* filo */
-#thread{position:absolute;left:0;top:0;width:var(--pad);pointer-events:none;z-index:60;overflow:visible}
-#thread .ghost{fill:none;stroke:var(--deep);stroke-width:2;opacity:.25}
-#thread .halo{fill:none;stroke:var(--deep);stroke-width:8.5;stroke-linecap:round}
-#thread .yarn{fill:none;stroke:var(--ivory);stroke-width:3.6;stroke-linecap:round}
-#thread .ball circle{fill:var(--ivory);stroke:var(--deep);stroke-width:3}
-#thread .ball path{fill:none;stroke:var(--deep);stroke-width:2.4;stroke-linecap:round}
-
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
-</style>
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/rammetto-one-latin-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+<!-- Google Search Console: se scegli la verifica con meta tag, incolla qui il tag che ti fornisce, per esempio:
+<meta name="google-site-verification" content="IL-TUO-CODICE">
+-->
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://www.tomgatowsky.it/#site", "url": "https://www.tomgatowsky.it/", "name": "Tom Gatowsky", "inLanguage": "it"}, {"@type": "Book", "@id": "https://www.tomgatowsky.it/#libro", "name": "Tom's Adventures", "alternateName": "Tom Gatowsky", "description": "Fumetto indipendente italiano tra filosofia, fisica e umorismo. Edizione limitata di 100 copie con copertina serigrafata a mano.", "inLanguage": "it", "genre": ["Fumetto", "Graphic novel", "Umorismo"], "bookEdition": "Edizione limitata, 100 copie numerate", "datePublished": "2026-08", "author": {"@type": "Person", "name": "Marco Bolmida"}, "illustrator": {"@type": "Person", "name": "Il Mago Frensis"}, "image": "https://www.tomgatowsky.it/assets/copertina.jpg", "url": "https://www.tomgatowsky.it/", "locationCreated": {"@type": "Place", "name": "Torino"}}]}</script>
 </head>
 <body>
 
-<header class="bar">
-  <div class="in">
-    <a class="brand" href="#top">Tom Gatowsky</a>
-    <nav aria-label="Sezioni">
-      <a href="#protagonisti">Protagonisti</a>
-      <a href="#tavole">Tavole</a>
-      <a href="#edizione">Edizione</a>
-      <a href="#contatti">Contatti</a>
-    </nav>
-  </div>
-</header>
 
+
+
+<a class="skip" href="#top">Vai al contenuto</a>
+<header class="bar"><div class="in"><a class="brand" href="index.html">Tom Gatowsky</a>
+<nav aria-label="Sezioni"><a href="index.html#protagonisti">Protagonisti</a><a href="index.html#tavole">Tavole</a><a href="index.html#edizione">Edizione</a><a href="index.html#contatti">Contatti</a></nav></div></header>
 <main id="top">
 <section class="hero on-blue">
   <div class="wrap">
     <h1 class="title" id="title" aria-label="Tom Gatowsky"><span class="row" aria-hidden="true">Tom</span><span class="row" aria-hidden="true">Gatowsky</span></h1>
     <p class="lead">Filosofia da cortile, fisica quantistica e croccantini al salmone.</p>
+    <p class="sub">Tom's Adventures è un fumetto indipendente italiano: strisce umoristiche tra filosofia, fisica e vita da gatto, con un gatto romantico, un gufo erudito e una gatta curiosa.</p>
     <p class="hint">Prova a toccare le lettere: non ci riuscirai mai davvero. Trascina invece i ritagli.</p>
     <div class="cta">
       <a class="btn" href="#tavole">Leggi le tavole</a>
       <a class="btn ghost" href="#contatti">Chiedi una copia</a>
     </div>
   </div>
-  <div class="sticker s-cover"><img src="assets/copertina.jpg" width="760" height="1078" alt="Copertina serigrafica del fumetto"></div>
+  <div class="sticker s-cover"><img src="assets/copertina.jpg" width="760" height="1078" alt="Copertina serigrafica di Tom's Adventures, fumetto indipendente di Marco Bolmida e Il Mago Frensis"></div>
   <div class="sticker s-jenny"><img src="assets/jenny.jpg" width="420" height="481" alt="Jenny"></div>
   <div class="sticker s-tom"><img src="assets/tom.jpg" width="420" height="417" alt="Tom"></div>
   <div class="sticker s-albert"><img src="assets/albert.jpg" width="420" height="414" alt="Albert"></div>
@@ -225,7 +63,7 @@ footer p{margin:0 0 .3rem;font-weight:700}
   <div class="wrap">
     <h2 class="big">Chi parla</h2>
     <p class="lead">Tre sguardi sulla realtà: l'istinto quotidiano, la ragione scientifica e il dubbio filosofico.</p>
-    <div style="height:2.4rem"></div>
+    <div class="gap"></div>
     <article class="who">
       <h3 class="name">Tom</h3>
       <div class="info">
@@ -271,6 +109,7 @@ footer p{margin:0 0 .3rem;font-weight:700}
     </div>
     <div class="pile" id="pile"></div>
     <p class="count" id="count" aria-live="polite"></p>
+    <nav class="tlinks" aria-label="Elenco delle tavole con trascrizione"><h3>Leggi le tavole in versione testo</h3><ul><li><a href="tavole/croccantini-ed-entropia.html">Tavola 1: Croccantini ed entropia</a></li><li><a href="tavole/qui-e-ora.html">Tavola 2: Qui e ora</a></li><li><a href="tavole/bernoulli-e-lidraulico.html">Tavola 3: Bernoulli e l'idraulico</a></li><li><a href="tavole/il-senso-di-tutto-questo.html">Tavola 4: Il senso di tutto questo</a></li><li><a href="tavole/il-gatto-nella-scatola.html">Tavola 5: Il gatto nella scatola</a></li><li><a href="tavole/il-tocco-impossibile.html">Tavola 6: Il tocco impossibile</a></li></ul></nav>
   </div>
 </section>
 
@@ -280,7 +119,7 @@ footer p{margin:0 0 .3rem;font-weight:700}
       <p class="num" aria-label="100 copie">/100<img class="book" src="assets/copertina.jpg" width="760" height="1078" alt="Copertina dell'edizione limitata" loading="lazy"></p>
     </div>
     <div>
-      <h2 style="font-size:clamp(2rem,4.6vw,3.6rem);margin-bottom:.5em">Edizione limitata</h2>
+      <h2 class="mid">Edizione limitata, serigrafata a mano</h2>
       <p>Un'autoproduzione curata nei dettagli artigianali: copertina serigrafata a mano, interni stampati in blu su carta bianca. Un oggetto da collezione prima ancora che un libro.</p>
       <p class="pull">Finalista al Lucca Comics Project Contest 2026, tra i progetti selezionati per le nuove proposte del fumetto italiano.</p>
       <dl class="colophon">
@@ -313,7 +152,7 @@ footer p{margin:0 0 .3rem;font-weight:700}
         <img class="mascot" src="assets/gatto-vivo.jpg" width="300" height="268" alt="">
         <h3 class="fh">Scrivici un messaggio</h3>
         <p class="fs">Rispondiamo personalmente a ogni richiesta.</p>
-        <form id="form" novalidate>
+        <form id="form" action="send.php" method="post" novalidate>
           <label>Nome e cognome<input type="text" name="nome" autocomplete="name" required></label>
           <label>Email<input type="email" name="email" autocomplete="email" required></label>
           <label>Motivo della richiesta
@@ -327,9 +166,11 @@ footer p{margin:0 0 .3rem;font-weight:700}
             </select>
           </label>
           <label>Messaggio<textarea name="msg" required></textarea></label>
-          <label class="consent"><input type="checkbox" required><span>Acconsento al trattamento dei dati personali solo per ricevere risposta a questa richiesta.</span></label>
+          <label class="consent"><input type="checkbox" required><span>Ho letto l'<a href="privacy.html">informativa sulla privacy</a>.</span></label>
+          <p class="fine">I dati inseriti servono solo a risponderti. Dettagli nell'<a href="privacy.html">informativa privacy</a>. Questo sito non usa cookie.</p>
           <div><button class="btn" type="submit">Invia la richiesta</button></div>
-          <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
+          <input type="hidden" name="t" value="">
+          <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" class="hp">
           <div class="note" id="note" role="status" hidden></div>
         </form>
       </div>
@@ -337,14 +178,16 @@ footer p{margin:0 0 .3rem;font-weight:700}
   </div>
 </section>
 </main>
-
 <footer>
   <div class="wrap">
     <div class="logo">Tom Gatowsky</div>
-    <p>Testi di Marco Bolmida. Illustrazioni di Il Mago Frensis. Serigrafia di Spazio Muffa.</p>
-    <p>Finalista Lucca Comics Project Contest 2026. Torino.</p>
+    <p>Testi di Marco Bolmida. Illustrazioni di Il Mago Frensis. Copertina serigrafica di Spazio Muffa. Stampa interni Skillpress.</p>
+    <nav class="links" aria-label="Informazioni legali"><a href="privacy.html">Privacy e cookie</a><a href="note-legali.html">Note legali e crediti</a><a href="index.html#contatti">Contatti</a></nav>
+    <p class="small">© 2026 Marco Bolmida e Il Mago Frensis. Tutti i diritti riservati. Titolare del sito: Marco Bolmida, Torino. Lucca Comics &amp; Games è un marchio dei rispettivi titolari: il progetto è solo menzionato come finalista del Project Contest 2026 e non è affiliato né sponsorizzato.</p>
   </div>
 </footer>
+
+
 
 <svg id="thread" aria-hidden="true">
   <path class="ghost" id="ghost"/>
@@ -367,207 +210,11 @@ footer p{margin:0 0 .3rem;font-weight:700}
   <div class="ctrl">
     <button class="btn" id="rMore">Prossima battuta</button>
     <button class="sm" id="rAll">Mostra tutto</button>
+    <a class="sm" id="rPage" href="#">Pagina testuale</a>
     <span id="rCount"></span>
   </div>
 </dialog>
 
-<script>
-const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
-const still=matchMedia("(prefers-reduced-motion:reduce)").matches;
-const svg=$("#thread"),line=$("#tline"),halo=$("#thalo"),ghost=$("#ghost"),ball=$("#ball");
-let L=1,H=1;
-const TAVOLE=[
- {tag:"fisica",title:"Croccantini ed entropia",who:"Tom e Albert",img:"assets/tavola-1.jpg",alt:"Tom, furioso per i croccantini, parla con Albert tra nuvole di polvere",lines:[
-  ["Tom","Il mio stupido umano mi ha comprato dei croccantini diversi. Non sono più al salmone, sono al pollo!! Che stress... come farò a sopravvivere?"],
-  ["Albert","Un organismo vivente aumenta continuamente la sua entropia, fino ad arrivare alla morte."],
-  ["Albert","Per ritardare questo momento, bisogna trarre dall'ambiente esterno entropia negativa."],
-  ["Tom","Mmm... questa entropia negativa la fanno anche al salmone?"]]},
- {tag:"amore",title:"Qui e ora",who:"Jenny e Tom",img:"assets/tavola-2.jpg",alt:"Jenny pensa al tempo mentre Tom la guarda con gli occhi a cuore",lines:[
-  ["Tom","Jenny, cosa stai pensando?"],
-  ["Jenny","Pensavo al fatto che nello spazio ci spostiamo nelle 3 dimensioni, ma nel tempo possiamo andare solo avanti."],
-  ["Jenny","Se tutti i luoghi esistono nello stesso momento, la stessa cosa potrebbe essere vera anche per gli istanti?"],
-  ["Tom","So solo che ti vorrei qui e ora!"]]},
- {tag:"fisica",title:"Bernoulli e l'idraulico",who:"Albert e Tom",img:"assets/tavola-3.jpg",alt:"Un'apparecchiatura da laboratorio con tubi, il gufo Albert e Tom sopra un blocco",lines:[
-  ["Albert","Bernoulli aveva ragione: la pressione è inversamente proporzionale alla velocità."],
-  ["Albert","Un fluido all'interno di una cisterna ha una velocità bassa e una pressione alta, quando entra in un condotto e il passaggio si fa stretto aumenta la velocità e diminuisce la pressione."],
-  ["Albert","Capita la stessa cosa alle persone. All'università sai che puoi prendere qualsiasi direzione, diventare qualsiasi cosa, senza sapere bene cosa si è, e questo crea molta pressione."],
-  ["Albert","Anni dopo una direzione la si è presa, giusta o sbagliata che sia, e il tempo scorre in fretta, ma si è più liberi dal peso di sapere chi si è."],
-  ["Tom","Mi stai dicendo che dovrei farmi vedere da un bravo idraulico?"]]},
- {tag:"esistenza",title:"Il senso di tutto questo",who:"Tom e Albert",img:"assets/tavola-4.jpg",alt:"Tom e Albert davanti a un muro di mattoni, una lattina rovesciata in basso",lines:[
-  ["Tom","Alle volte mi chiedo quale sia il senso di tutto questo..."],
-  ["Albert","Questa domanda, come tanti altri meccanismi complessi della nostra mente, altro non sono che effetti collaterali di un sistema nervoso che ha come obiettivo principale quello di permettere la vita all'interno di un corpo complesso."],
-  ["Tom","Il tuo è un bel modo di dire che è una domanda del cazzo?"]]},
- {tag:"fisica",title:"Il gatto nella scatola",who:"Tom, Albert e Schrödinger",img:"assets/tavola-5.jpg",alt:"Sopra la terra Tom osserva una lucertola, sotto una rete di nodi e il gatto di Schrödinger",lines:[
-  ["Albert","Tom... stai ancora cercando di catturare quella povera lucertola?"],
-  ["Tom","Esattamente, sono qui a guardare quando esce per capire le sue abitudini."],
-  ["Albert","Ma la tua osservazione influenzerà il suo comportamento!"],
-  ["Dalla scatola","Per favore Albert, smettila con questa storia..."],
-  ["Dalla scatola","Schroëdinger era solo un sadico psicopatico, fidati!"]]},
- {tag:"amore",title:"Il tocco impossibile",who:"Tom e Albert",img:"assets/tavola-6.jpg",alt:"Albert ai piedi di un albero, un ingrandimento mostra gli elettroni che si respingono",lines:[
-  ["Tom","Hey Albert, cosa stai facendo?"],
-  ["Albert","Stavo pensando al fatto che in realtà non puoi mai veramente toccare qualcosa... quello che senti è solamente la repulsione magnetica tra elettroni."],
-  ["Albert","Forse è per questo che è difficile creare un contatto profondo con una persona."],
-  ["Tom","A me sembra una cosa molto igienica!"]]}
-];
-
-/* TITOLO: le lettere si respingono dal puntatore, come gli elettroni della tavola 6 */
-const rows=$$(".title .row");
-rows.forEach(r=>{const t=r.textContent;r.textContent="";[...t].forEach(c=>{const s=document.createElement("span");s.className="ch";s.textContent=c;r.appendChild(s)})});
-const chars=$$(".ch").map(el=>({el,x:0,y:0,vx:0,vy:0,bx:0,by:0}));
-function measure(){
-  chars.forEach(c=>c.el.style.transform="none");
-  chars.forEach(c=>{const r=c.el.getBoundingClientRect();c.bx=r.left+r.width/2+scrollX;c.by=r.top+r.height/2+scrollY;c.x=c.y=c.vx=c.vy=0});
-}
-let px=-9999,py=-9999,run=false;
-function step(){
-  let moving=false;
-  const R=Math.max(130,Math.min(220,innerWidth*.17));
-  for(const c of chars){
-    const dx=c.bx+c.x-px,dy=c.by+c.y-py,d=Math.hypot(dx,dy)||1;
-    if(d<R){const f=Math.pow(1-d/R,2)*3.4;c.vx+=dx/d*f;c.vy+=dy/d*f}
-    c.vx+=-c.x*.07;c.vy+=-c.y*.07;c.vx*=.84;c.vy*=.84;c.x+=c.vx;c.y+=c.vy;
-    c.el.style.transform="translate("+c.x.toFixed(1)+"px,"+c.y.toFixed(1)+"px) rotate("+(c.x*.18).toFixed(1)+"deg)";
-    if(Math.abs(c.x)+Math.abs(c.y)+Math.abs(c.vx)+Math.abs(c.vy)>.06)moving=true;
-  }
-  if(moving||px>-999)requestAnimationFrame(step);else run=false;
-}
-function kick(){if(!run&&!still){run=true;requestAnimationFrame(step)}}
-addEventListener("pointermove",e=>{px=e.clientX+scrollX;py=e.clientY+scrollY;kick()},{passive:true});
-document.addEventListener("pointerleave",()=>{px=py=-9999});
-addEventListener("pointerup",e=>{if(e.pointerType!=="mouse"){px=py=-9999;kick()}});
-
-/* RITAGLI trascinabili */
-let z=10;
-$$(".sticker").forEach(s=>{
-  let sx,sy,ox,oy;
-  s.addEventListener("pointerdown",e=>{
-    s.setPointerCapture(e.pointerId);sx=e.clientX;sy=e.clientY;
-    const hr=s.offsetParent.getBoundingClientRect(),r=s.getBoundingClientRect();
-    ox=r.left-hr.left;oy=r.top-hr.top;
-    s.style.right="auto";s.style.bottom="auto";s.style.left=ox+"px";s.style.top=oy+"px";
-    s.classList.add("drag");s.style.zIndex=++z;
-  });
-  s.addEventListener("pointermove",e=>{
-    if(!s.hasPointerCapture(e.pointerId))return;
-    s.style.left=(ox+e.clientX-sx)+"px";s.style.top=(oy+e.clientY-sy)+"px";
-  });
-  const up=()=>s.classList.remove("drag");
-  s.addEventListener("pointerup",up);s.addEventListener("pointercancel",up);
-});
-
-/* PROTAGONISTI */
-$$(".say").forEach(b=>b.addEventListener("click",()=>{
-  const bub=b.nextElementSibling,open=bub.hidden;
-  bub.hidden=!open;b.setAttribute("aria-expanded",open);
-  b.textContent=(open?"Zitto, ":"Fai parlare ")+b.textContent.split(" ").pop();
-}));
-
-/* TAVOLE + filtri */
-const pile=$("#pile");
-TAVOLE.forEach((t,i)=>{
-  const b=document.createElement("button");
-  b.className="tile";b.dataset.tag=t.tag;
-  b.setAttribute("aria-label","Leggi la tavola: "+t.title);
-  b.innerHTML='<div class="page"><img src="'+t.img+'" alt="'+t.alt+'" width="1200" height="852" loading="lazy"></div><div class="ttl">'+t.title+'</div><div class="who2">'+t.who+'</div>';
-  b.addEventListener("click",()=>openReader(i));
-  pile.appendChild(b);
-});
-function applyFilter(f){
-  let n=0;
-  $$(".tile").forEach(t=>{const show=f==="all"||t.dataset.tag===f;t.hidden=!show;if(show)n++});
-  $("#count").textContent=n===1?"1 tavola":n+" tavole";
-  layout();
-}
-$$(".chip").forEach(c=>c.addEventListener("click",()=>{
-  $$(".chip").forEach(x=>x.setAttribute("aria-pressed",x===c));
-  applyFilter(c.dataset.f);
-}));
-
-/* LETTORE: una battuta alla volta */
-const R_=$("#reader");let cur=0,shown=0;
-function renderTalk(){
-  const t=TAVOLE[cur],box=$("#talk");
-  for(let k=box.children.length;k<shown;k++){
-    const [who,txt]=t.lines[k];
-    const d=document.createElement("div");
-    d.className="bub"+(who==="Tom"||who==="Jenny"?"":" r");
-    const b=document.createElement("b");b.textContent=who;
-    d.append(b,document.createTextNode(txt));
-    box.appendChild(d);
-  }
-  if(box.lastElementChild&&shown>1)box.lastElementChild.scrollIntoView({block:"nearest",behavior:still?"auto":"smooth"});
-  const done=shown>=t.lines.length;
-  $("#rCount").textContent=shown+" di "+t.lines.length+" battute";
-  $("#rMore").textContent=done?(cur<TAVOLE.length-1?"Tavola successiva":"Ricomincia"):"Prossima battuta";
-  $("#rAll").hidden=done;
-}
-function load(i){
-  cur=(i+TAVOLE.length)%TAVOLE.length;shown=1;
-  const t=TAVOLE[cur];
-  $("#rTitle").textContent=t.title;$("#rImg").src=t.img;$("#rImg").alt=t.alt;
-  $("#talk").innerHTML="";renderTalk();R_.scrollTop=0;
-}
-function openReader(i){load(i);R_.showModal()}
-$("#rMore").onclick=()=>{const n=TAVOLE[cur].lines.length;if(shown<n){shown++;renderTalk()}else load(cur<TAVOLE.length-1?cur+1:0)};
-$("#rAll").onclick=()=>{shown=TAVOLE[cur].lines.length;renderTalk()};
-$("#rPrev").onclick=()=>load(cur-1);
-$("#rNext").onclick=()=>load(cur+1);
-$("#rClose").onclick=()=>R_.close();
-R_.addEventListener("click",e=>{if(e.target===R_)R_.close()});
-R_.addEventListener("keydown",e=>{if(e.key==="ArrowRight")load(cur+1);if(e.key==="ArrowLeft")load(cur-1)});
-
-/* MODULO CONTATTI
-   Per ricevere i messaggi scegli UNA delle due strade:
-   1) formEndpoint: incolla l'indirizzo del tuo modulo Formspree (https://formspree.io/f/xxxxxxx)
-   2) email: se formEndpoint è vuoto, il modulo apre l'app di posta del visitatore verso questo indirizzo */
-const CONFIG={formEndpoint:"",email:"INSERISCI-LA-TUA-EMAIL@esempio.it"};
-$("#form").addEventListener("submit",e=>{
-  e.preventDefault();
-  const f=e.target,n=$("#note");n.hidden=false;
-  const ok=f.nome.value.trim()&&/\S+@\S+\.\S+/.test(f.email.value)&&f.msg.value.trim()&&f.querySelector("[type=checkbox]").checked;
-  if(!ok){n.textContent="Compila nome, email valida e messaggio, e spunta il consenso per inviare.";return}
-  if(CONFIG.formEndpoint){
-    n.textContent="Invio in corso...";
-    fetch(CONFIG.formEndpoint,{method:"POST",headers:{Accept:"application/json"},body:new FormData(f)})
-      .then(r=>{if(r.ok){n.textContent="Messaggio inviato. Grazie, ti rispondiamo presto.";f.reset()}else throw 0})
-      .catch(()=>{n.textContent="Qualcosa è andato storto. Riprova tra poco o scrivici direttamente a "+CONFIG.email+"."});
-  }else{
-    const body="Nome: "+f.nome.value+"\nEmail: "+f.email.value+"\nMotivo: "+f.motivo.value+"\n\n"+f.msg.value;
-    location.href="mailto:"+CONFIG.email+"?subject="+encodeURIComponent("Tom Gatowsky: "+f.motivo.value)+"&body="+encodeURIComponent(body);
-    n.textContent="Si apre la tua app di posta per completare l'invio.";
-  }
-});
-
-/* FILO di lana: si svolge scorrendo, il gomitolo è in punta */
-function layout(){
-  H=Math.max(document.documentElement.scrollHeight,document.body.scrollHeight);
-  const W=svg.getBoundingClientRect().width||40,cx=W*.5,amp=W*.3;
-  svg.setAttribute("height",H);svg.setAttribute("viewBox","0 0 "+W+" "+H);
-  let d="M"+cx+" 0",y=0,s=1,seed=7;
-  while(y<H){
-    seed=(seed*9301+49297)%233280;
-    const step=140+(seed/233280)*160,ny=Math.min(H,y+step),m=(y+ny)/2;
-    const nx=cx+s*amp*(.55+((seed%97)/97)*.6);
-    d+=" C"+(cx+s*-amp*.2)+" "+m+" "+nx+" "+m+" "+nx+" "+ny;
-    y=ny;s=-s;
-  }
-  [ghost,halo,line].forEach(p=>p.setAttribute("d",d));
-  L=line.getTotalLength();
-  [halo,line].forEach(p=>p.style.strokeDasharray=L);
-  tick();measure();
-}
-function tick(){
-  const f=Math.min(1,Math.max(0,(scrollY+innerHeight*.55)/H));
-  [halo,line].forEach(p=>p.style.strokeDashoffset=L*(1-f));
-  const p=line.getPointAtLength(L*f);
-  ball.setAttribute("transform","translate("+p.x+" "+p.y+") rotate("+(f*L/9)+")");
-}
-addEventListener("scroll",tick,{passive:true});
-addEventListener("resize",layout);
-addEventListener("load",layout);
-if(document.fonts&&document.fonts.ready)document.fonts.ready.then(layout);
-new ResizeObserver(layout).observe(document.body);
-applyFilter("all");
-</script>
+<script src="assets/js/main.js" defer></script>
 </body>
 </html>
